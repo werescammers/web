@@ -1,0 +1,564 @@
+{
+  "alerts": [
+    {
+      "id": "ALT-001",
+      "type": "SOS",
+      "status": "responding",
+      "priority": "Critical",
+      "touristName": "John Smith",
+      "phone": "+1-555-0123",
+      "location": "Taj Mahal, Agra",
+      "assignedTeam": "Alpha Team",
+      "summary": "Tourist reported being followed by suspicious individuals.",
+      "timestamp": "2025-09-15T13:18:50Z",
+      "coords": [
+        27.1751,
+        78.0421
+      ]
+    },
+    {
+      "id": "ALT-002",
+      "type": "Medical Emergency",
+      "status": "responding",
+      "priority": "High",
+      "touristName": "Sarah Johnson",
+      "phone": "+44-7700-900123",
+      "location": "Red Fort, Delhi",
+      "assignedTeam": "Bravo Team",
+      "summary": "Tourist collapsed, possible heat stroke.",
+      "timestamp": "2025-09-15T13:12:50Z",
+      "coords": [
+        28.6562,
+        77.241
+      ]
+    },
+    {
+      "id": "ALT-003",
+      "type": "Theft",
+      "status": "investigating",
+      "priority": "High",
+      "touristName": "Maria Garcia",
+      "phone": "+34-600-123456",
+      "location": "Marine Drive, Mumbai",
+      "assignedTeam": "Charlie Team",
+      "summary": "Purse stolen while taking photos, passport missing.",
+      "timestamp": "2025-09-15T13:00:15Z",
+      "coords": [
+        18.9432,
+        72.8247
+      ]
+    },
+    {
+      "id": "ALT-004",
+      "type": "Lost Tourist",
+      "status": "resolved",
+      "priority": "Medium",
+      "touristName": "Hans Mueller",
+      "phone": "+49-30-12345678",
+      "location": "Hawa Mahal, Jaipur",
+      "assignedTeam": "Delta Team",
+      "summary": "Reunited successfully.",
+      "timestamp": "2025-09-15T12:45:00Z",
+      "coords": [
+        26.9239,
+        75.8267
+      ]
+    },
+    {
+      "id": "ALT-005",
+      "type": "Scam Report",
+      "status": "investigating",
+      "priority": "Low",
+      "touristName": "Li Wei",
+      "phone": "+86-138-0013-8000",
+      "location": "Gateway of India, Mumbai",
+      "assignedTeam": "Echo Team",
+      "summary": "Tourist reports overcharging by local vendors.",
+      "timestamp": "2025-09-15T12:15:30Z",
+      "coords": [
+        18.922,
+        72.8347
+      ]
+    },
+    {
+      "id": "ALT-006",
+      "type": "Medical Emergency",
+      "status": "active",
+      "priority": "Critical",
+      "touristName": "Emily Clark",
+      "phone": "+1-212-555-0199",
+      "location": "Qutub Minar, Delhi",
+      "assignedTeam": "Foxtrot Team",
+      "summary": "Allergic reaction reported.",
+      "timestamp": "2025-09-15T11:55:10Z",
+      "coords": [
+        28.5245,
+        77.1855
+      ]
+    },
+    {
+      "id": "ALT-007",
+      "type": "Theft",
+      "status": "resolved",
+      "priority": "Medium",
+      "touristName": "Kenji Tanaka",
+      "phone": "+81-90-1234-5678",
+      "location": "Amer Fort, Jaipur",
+      "assignedTeam": "Delta Team",
+      "summary": "Stolen camera recovered.",
+      "timestamp": "2025-09-15T11:30:00Z",
+      "coords": [
+        26.9855,
+        75.8513
+      ]
+    },
+    {
+      "id": "ALT-008",
+      "type": "SOS",
+      "status": "responding",
+      "priority": "High",
+      "touristName": "Chloe Dubois",
+      "phone": "+33-6-12-34-56-78",
+      "location": "Calangute Beach, Goa",
+      "assignedTeam": "Golf Team",
+      "summary": "Tourist in water distress, lifeguard responding.",
+      "timestamp": "2025-09-15T10:45:20Z",
+      "coords": [
+        15.5485,
+        73.7628
+      ]
+    },
+    {
+      "id": "ALT-009",
+      "type": "Public Disturbance",
+      "status": "active",
+      "priority": "Medium",
+      "touristName": "Anonymous Report",
+      "phone": "N/A",
+      "location": "Jantar Mantar, Delhi",
+      "assignedTeam": "Hotel Team",
+      "summary": "Large, unauthorized gathering causing disruption to tourist access.",
+      "timestamp": "2025-09-15T16:50:00Z",
+      "coords": [
+        28.6271,
+        77.2166
+      ]
+    },
+    {
+      "id": "ALT-010",
+      "type": "Vehicle Accident",
+      "status": "resolved",
+      "priority": "High",
+      "touristName": "Peter Jones",
+      "phone": "+1-310-555-0155",
+      "location": "Mumbai-Pune Expressway",
+      "assignedTeam": "Alpha Team",
+      "summary": "Minor traffic accident involving a tourist vehicle. No injuries reported, vehicle towed.",
+      "timestamp": "2025-09-15T09:20:00Z",
+      "coords": [
+        18.9616,
+        73.1983
+      ]
+    }
+  ],
+  "responseTeams": [
+    {
+      "id": "T01",
+      "name": "Alpha Team",
+      "phone": "+918005550101",
+      "status": "available",
+      "location": "Mumbai Central",
+      "members": 4,
+      "avgResponseTime": 6.2,
+      "incidentsHandled": 28,
+      "successRate": 96,
+      "specialization": "Medical Emergency",
+      "equipment": [
+        "First Aid",
+        "AED",
+        "Oxygen"
+      ]
+    },
+    {
+      "id": "T02",
+      "name": "Bravo Team",
+      "phone": "+918005550102",
+      "status": "responding",
+      "location": "Delhi CP",
+      "members": 3,
+      "avgResponseTime": 7.1,
+      "incidentsHandled": 32,
+      "successRate": 94,
+      "specialization": "Security Threat",
+      "equipment": [
+        "Radio",
+        "GPS",
+        "Emergency Kit"
+      ]
+    },
+    {
+      "id": "T03",
+      "name": "Charlie Team",
+      "phone": "+918005550103",
+      "status": "available",
+      "location": "Agra Station",
+      "members": 5,
+      "avgResponseTime": 5.8,
+      "incidentsHandled": 25,
+      "successRate": 98,
+      "specialization": "Tourist Assistance",
+      "equipment": [
+        "Translation Kit",
+        "First Aid",
+        "Communication"
+      ]
+    },
+    {
+      "id": "T04",
+      "name": "Delta Team",
+      "phone": "+918005550104",
+      "status": "resolved",
+      "location": "Jaipur City",
+      "members": 4,
+      "avgResponseTime": 6.9,
+      "incidentsHandled": 30,
+      "successRate": 95,
+      "specialization": "Theft & Loss",
+      "equipment": [
+        "Radio",
+        "Investigation Kit"
+      ]
+    },
+    {
+      "id": "T05",
+      "name": "Echo Team",
+      "phone": "+918005550105",
+      "status": "investigating",
+      "location": "South Mumbai",
+      "members": 2,
+      "avgResponseTime": 7.5,
+      "incidentsHandled": 22,
+      "successRate": 92,
+      "specialization": "Scam & Fraud",
+      "equipment": [
+        "Communication",
+        "Local Contacts"
+      ]
+    }
+  ],
+  "protocols": [
+    {
+      "type": "Medical Emergency Protocol",
+      "steps": [
+        "Assess severity and call medical services",
+        "Dispatch nearest medical response team",
+        "Notify embassy if foreign national",
+        "Coordinate with hospital admission",
+        "Provide family notification support"
+      ]
+    },
+    {
+      "type": "Security Threat Protocol",
+      "steps": [
+        "Secure immediate area and ensure safety",
+        "Gather witness statements and information",
+        "Coordinate with local law enforcement",
+        "Review CCTV footage if available",
+        "File an official incident report"
+      ]
+    },
+    {
+      "type": "Lost Tourist Protocol",
+      "steps": [
+        "Obtain tourist's last known location and description",
+        "Broadcast information to all nearby teams and authorities",
+        "Check local transport hubs and hotels",
+        "Utilize CCTV network for tracking",
+        "Coordinate with local community leaders"
+      ]
+    },
+    {
+      "type": "Natural Disaster Protocol",
+      "steps": [
+        "Issue immediate warnings and alerts to all tourists in the affected region",
+        "Establish and communicate locations of safe zones and shelters",
+        "Coordinate with national and local disaster response agencies",
+        "Deploy specialized teams for search, rescue, and medical aid",
+        "Arrange for emergency supplies (water, food, first aid)",
+        "Assess damage and report to relevant authorities"
+      ]
+    }
+  ],
+  "regions": [
+    {
+      "id": "north",
+      "name": "North Zone"
+    },
+    {
+      "id": "south",
+      "name": "South Zone"
+    },
+    {
+      "id": "east",
+      "name": "East Zone"
+    },
+    {
+      "id": "west",
+      "name": "West Zone"
+    },
+    {
+      "id": "all",
+      "name": "All Regions"
+    }
+  ],
+  "riskAssessment": [
+    {
+      "location": "Mumbai",
+      "riskScore": 85,
+      "incidents": 45,
+      "touristCount": 3200,
+      "riskLevel": "High"
+    },
+    {
+      "location": "Delhi",
+      "riskScore": 78,
+      "incidents": 38,
+      "touristCount": 2800,
+      "riskLevel": "Medium"
+    },
+    {
+      "location": "Agra",
+      "riskScore": 92,
+      "incidents": 52,
+      "touristCount": 4100,
+      "riskLevel": "High"
+    },
+    {
+      "location": "Jaipur",
+      "riskScore": 88,
+      "incidents": 41,
+      "touristCount": 2900,
+      "riskLevel": "High"
+    },
+    {
+      "location": "Goa",
+      "riskScore": 65,
+      "incidents": 28,
+      "touristCount": 3500,
+      "riskLevel": "Low"
+    },
+    {
+      "location": "Kerala",
+      "riskScore": 70,
+      "incidents": 31,
+      "touristCount": 2600,
+      "riskLevel": "Medium"
+    }
+  ],
+  "conversations": [
+    {
+      "id": 1,
+      "name": "Alpha Team Leader",
+      "preview": "Responding to SOS at Taj Mahal, ETA 3 minutes",
+      "time": "2m ago",
+      "priority": "high",
+      "notificationCount": 2,
+      "status": "active",
+      "icon": "cell_tower",
+      "messages": [
+        {
+          "sender": "Alpha Team - 2m ago",
+          "text": "Responding to SOS at Taj Mahal, ETA 3 minutes",
+          "type": "incoming"
+        },
+        {
+          "sender": "Control Center - 1m ago",
+          "text": "Acknowledged. Medical backup dispatched.",
+          "type": "outgoing"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Tourist - John Smith",
+      "preview": "ok we need more info to guide you to the...",
+      "time": "Just now",
+      "priority": "medium",
+      "notificationCount": 2,
+      "status": "waiting",
+      "icon": "person",
+      "messages": [
+        {
+          "sender": "John Smith - 5m ago",
+          "text": "Need help with directions to hotel",
+          "type": "incoming"
+        },
+        {
+          "sender": "Control Center - Just now",
+          "text": "ok we need more info to guide you to the hotel",
+          "type": "outgoing"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Embassy - UK",
+      "preview": "Regarding missing passport case #12345",
+      "time": "15m ago",
+      "priority": "medium",
+      "notificationCount": 0,
+      "status": "active",
+      "icon": "flag",
+      "messages": []
+    },
+    {
+      "id": 4,
+      "name": "Bravo Team",
+      "preview": "Medical emergency resolved, returning to base",
+      "time": "32m ago",
+      "priority": "low",
+      "notificationCount": 0,
+      "status": "standby",
+      "icon": "cell_tower",
+      "messages": []
+    }
+  ],
+  "emergencyContacts": [
+    {
+      "group": "Emergency Services",
+      "contacts": [
+        {
+          "name": "Police Control Room",
+          "number": "100",
+          "status": "available"
+        },
+        {
+          "name": "Medical Emergency",
+          "number": "108",
+          "status": "available"
+        },
+        {
+          "name": "Fire Department",
+          "number": "101",
+          "status": "active"
+        }
+      ]
+    },
+    {
+      "group": "Tourist Services",
+      "contacts": [
+        {
+          "name": "Tourist Helpline",
+          "number": "1363",
+          "status": "available"
+        }
+      ]
+    },
+    {
+      "group": "Embassy",
+      "contacts": [
+        {
+          "name": "US Embassy",
+          "number": "+91-11-2419-8000",
+          "status": "available"
+        },
+        {
+          "name": "UK Embassy",
+          "number": "+91-11-2687-2161",
+          "status": "active"
+        },
+        {
+          "name": "German Embassy",
+          "number": "+91-11-4419-9199",
+          "status": "busy"
+        }
+      ]
+    }
+  ],
+  "broadcasts": [
+    {
+      "type": "Weather Alert",
+      "status": "delivered",
+      "message": "Heavy rainfall expected in Mumbai region. All teams maintain high alert.",
+      "timestamp": "1 hour ago",
+      "reached": "2,847 devices"
+    },
+    {
+      "type": "Security Advisory",
+      "status": "delivered",
+      "message": "Pickpocketing incidents reported near Gateway of India. Increase patrols.",
+      "timestamp": "3 hours ago",
+      "reached": "1,234 devices"
+    },
+    {
+      "type": "Emergency Alert",
+      "status": "delivered",
+      "message": "Medical emergency at Red Fort. Alpha team responding immediately.",
+      "timestamp": "5 hours ago",
+      "reached": "3,456 devices"
+    }
+  ],
+  "translators": [
+    {
+      "language": "Spanish",
+      "status": "available",
+      "name": "Maria Rodriguez"
+    },
+    {
+      "language": "French",
+      "status": "available",
+      "name": "Pierre Dubois"
+    },
+    {
+      "language": "German",
+      "status": "busy",
+      "name": "Hans Mueller"
+    },
+    {
+      "language": "Japanese",
+      "status": "available",
+      "name": "Yuki Tanaka"
+    },
+    {
+      "language": "Chinese",
+      "status": "available",
+      "name": "Li Wei"
+    },
+    {
+      "language": "Russian",
+      "status": "offline",
+      "name": "Ivan Petrov"
+    }
+  ],
+
+
+"recentReports": [
+    {
+      "id": "RPT-001",
+      "title": "Q4 Incident Analysis",
+      "tag": "completed",
+      "description": "Custom analysis of Q4 incidents with geographical breakdown",
+      "createdBy": "Admin",
+      "dateRange": "Oct 1 - Dec 31, 2023",
+      "fileSize": "8.4 MB"
+    },
+    {
+      "id": "RPT-002",
+      "title": "Embassy Communication Report",
+      "tag": "processing",
+      "description": "Report on embassy communications and coordination",
+      "createdBy": "Supervisor",
+      "dateRange": "Last 30 days",
+      "fileSize": "Processing..."
+    },
+    {
+      "id": "RPT-003",
+      "title": "Daily Incident Summary",
+      "tag": "completed",
+      "description": "Auto-generated daily summary for 2025-09-15",
+      "createdBy": "System",
+      "dateRange": "Last 24 hours",
+      "fileSize": "2.3 MB"
+    }
+  ]
+}
